@@ -1,0 +1,8 @@
+{
+  "name": "DeepTrace AI",
+  "description": "Digital media forensics and deepfake investigation platform featuring cryptographic hashing, EXIF verification, Error Level Analysis heatmaps, frame-by-frame video inspection, and AI-assisted authenticity assessment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
